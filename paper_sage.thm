@@ -1,0 +1,16 @@
+{
+  "format": "lis-theme-v1",
+  "name": "Paper Sage",
+  "colors": {
+    "bg": "#F4F1E8",
+    "surface": "#E7E4D9",
+    "text": "#30372E",
+    "muted": "#697064",
+    "accent": "#71856A",
+    "accentText": "#FFFFFF"
+  },
+  "radius": 18,
+  "backgroundImage": "",
+  "opacity": 10,
+  "customCss": ".pin { box-shadow: 0 4px 18px rgba(48,55,46,.08); }\n.tag { letter-spacing: .02em; }"
+}
